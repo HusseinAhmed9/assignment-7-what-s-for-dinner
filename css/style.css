@@ -1,0 +1,31 @@
+/* Global */
+:root{--plum: #3e1f3a;--saffron: #f4b03a;--saffron-dark: #de9a25;--paper: #f5f2f6;--ink: #241a2b;--muted: #6b6275;--line: #e3dce6;}
+body{font-family: "Bricolage Grotesque", system-ui, sans-serif;background-color: var(--paper);color: var(--ink);}
+/* Page header */
+.site-title {font-size: 1.6rem;font-weight: 800;letter-spacing: -0.02em;margin-bottom: 0.1rem;}
+.site-tagline{color: var(--muted);}
+/* The meal card */
+.meal-card{background-color: #ffffff;border: 1px solid var(--line);border-radius: 24px;overflow: hidden;}
+/* Left side */
+.plate-panel{background-color: var(--plum);color: #f6ebf4;}
+.rating {font-weight: 600;}
+.star{color: var(--saffron);}
+.plate{width: min(220px, 60vw);aspect-ratio: 1 / 1;border-radius: 50%;background-color: #fffdf9;display: grid;place-items: center;font-size: 6.5rem;line-height: 1;box-shadow:0 0 0 10px rgba(255, 255, 255, 0.08), 0 0 0 22px rgba(255, 255, 255, 0.05);}
+.btn-saffron {--bs-btn-color: var(--plum);--bs-btn-bg: var(--saffron);--bs-btn-border-color: var(--saffron);--bs-btn-hover-color: var(--plum);--bs-btn-hover-bg: var(--saffron-dark);--bs-btn-hover-border-color: var(--saffron-dark);--bs-btn-active-color: var(--plum);--bs-btn-active-bg: var(--saffron-dark);--bs-btn-active-border-color: var(--saffron-dark);--bs-btn-focus-shadow-rgb: 244, 176, 58;font-weight: 700;}
+/* Right side */
+.badge.tag {background-color: var(--paper);color: var(--plum);border: 1px solid var(--line);font-weight: 600;font-size: 0.85rem;}
+.meal-name {font-size:clamp(1.9rem, 4vw, 2.6rem);font-weight:800;line-height:1.1;letter-spacing:-0.02em;}
+.meal-description {color: var(--muted);font-size: 1.05rem;max-width: 60ch;}
+.stats {border-top: 1px solid var(--line);border-bottom: 1px solid var(--line);padding: 1rem 0;}
+.stat-value {font-size: 1.6rem;font-weight: 800;}
+.stat-label {color: var(--muted);font-size: 0.9rem;}
+/* Tabs */
+.nav-pills {--bs-nav-link-color: var(--muted);--bs-nav-link-hover-color: var(--plum);--bs-nav-pills-link-active-color: #ffffff;--bs-nav-pills-link-active-bg: var(--plum);gap: 0.25rem;}
+.nav-pills .nav-link {font-weight: 600;}
+.list-group {--bs-list-group-bg: transparent;--bs-list-group-border-color: var(--line);}
+.instructions {padding-left: 1.25rem;max-width: 65ch;}
+.instructions li {margin-bottom: 0.75rem;padding-left: 0.25rem;}
+.instructions li::marker {color: var(--plum);font-weight: 700;}
+.nutrient-value {font-size: 1.5rem;font-weight: 800;}
+.nutrient-label {color: var(--muted);font-size: 0.9rem;}
+.chef-tip {border-left: 4px solid var(--saffron);padding: 0.5rem 0 0.5rem 1rem;font-size: 1.15rem;max-width: 55ch;}
